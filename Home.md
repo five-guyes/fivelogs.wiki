@@ -67,5 +67,21 @@ feat: 비밀번호 재설정 로직
 ![image](https://github.com/user-attachments/assets/0261350d-ff5b-4d2e-b359-5f1a5fe8271d)
 
 
+<html>
+<body>
+<!--StartFragment--><h3 data-start="127" data-end="147" class="">✅ GitHub Flow 예시</h3>
+<div class="pointer-events-none relative left-[50%] flex w-[100cqw] translate-x-[-50%] justify-center *:pointer-events-auto"><div class="tableContainer horzScrollShadows">
+작업 순서 | 개발자
+-- | --
+1. 이슈 생성 | 🧑‍💻 Alice
+2. 브랜치 생성 (feature/issue-123) | 🧑‍💻 Alice
+3. 작업 진행 (여러 번 커밋 가능) | 🧑‍💻 Alice
+4. PR(Pull Request) 생성 | 🧑‍💻 Alice
+5. 코드 리뷰 & Merge | ✅ Reviewer (ex. Bob)
+6. 브랜치 삭제 | 🧑‍💻 Alice
+7. 반복 (새 이슈 생성 및 작업) | 팀원 전체
 
+</div></div><!--EndFragment-->
+</body>
+</html>
 
