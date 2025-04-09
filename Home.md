@@ -62,4 +62,10 @@ feat: 비밀번호 재설정 로직
 | `chore`    | 기타 설정, 빌드, 패키지 등           |
 | `test`     | 테스트 코드 추가/수정                |
 
+## git hub flow
+
+![image](https://github.com/user-attachments/assets/0261350d-ff5b-4d2e-b359-5f1a5fe8271d)
+
+
+
 
